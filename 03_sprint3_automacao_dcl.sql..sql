@@ -146,6 +146,7 @@ GRANT EXECUTE ON PROCEDURE db_techmart.sp_aplicar_desconto_categoria TO 'gerente
 GRANT EXECUTE ON FUNCTION db_techmart.fn_classificar_fidelidade_cliente TO 'gerente_comercial'@'localhost';
 
 
+
 CREATE USER 'operador_pdv'@'localhost' IDENTIFIED BY 'Pdv@2026';
 GRANT SELECT ON db_techmart.produtos TO 'operador_pdv'@'localhost';
 GRANT SELECT ON db_techmart.clientes TO 'operador_pdv'@'localhost';
